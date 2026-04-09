@@ -1,5 +1,3 @@
-# minimax-en-python
-El Laberinto del Gato y el Ratón: Un Duelo de Inteligencias en Python
 # 🧪 Minimax Lab — El Laberinto del Gato y el Ratón
 
 ## ¿Qué es esto?
